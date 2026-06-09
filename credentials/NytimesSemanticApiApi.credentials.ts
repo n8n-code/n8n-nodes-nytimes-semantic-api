@@ -8,7 +8,7 @@ import type {
 export class NytimesSemanticApiApi implements ICredentialType {
 	name = 'N8nDevNytimesSemanticApiApi';
 
-	displayName = 'nytimes-semantic-api API';
+	displayName = 'Nytimes Semantic API';
 
 	icon: Icon = { light: 'file:../nodes/NytimesSemanticApi/nytimes-semantic-api.png', dark: 'file:../nodes/NytimesSemanticApi/nytimes-semantic-api.dark.png' };
 
@@ -22,7 +22,7 @@ export class NytimesSemanticApiApi implements ICredentialType {
 			default: 'http://api.nytimes.com/svc/semantic/v2/concept',
 			required: true,
 			placeholder: 'http://api.nytimes.com/svc/semantic/v2/concept',
-			description: 'The base URL of your nytimes-semantic-api API server',
+			description: 'The base URL of your Nytimes Semantic API server',
 		},
 		{
 			displayName: 'API Key',

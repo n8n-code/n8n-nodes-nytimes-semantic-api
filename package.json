@@ -1,6 +1,6 @@
 {
   "name": "@n8n-dev/n8n-nodes-nytimes-semantic-api",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Semantic API complements the Articles API. With the Semantic API, you get access to the long list of people, places, organizations and other locations, entities and descriptors that make up the..",
   "license": "MIT",
   "homepage": "https://n8n-code.github.io/n8n-dev/#/n8n-nodes-nytimes-semantic-api",
@@ -11,7 +11,7 @@
     "n8n-community-node-package",
     "openapi",
     "swagger",
-    "api",
+    "API",
     "automation",
     "workflow",
     "nytimes-semantic-api"

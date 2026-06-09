@@ -27,9 +27,9 @@ export const defaultDescription: INodeProperties[] = [
 					}
 				},
 				{
-					"name": "GET Search Json",
-					"value": "GET Search Json",
-					"action": "GET Search Json",
+					"name": "GET Search JSON",
+					"value": "GET Search JSON",
+					"action": "GET Search JSON",
 					"description": "",
 					"routing": {
 						"request": {
@@ -158,7 +158,7 @@ export const defaultDescription: INodeProperties[] = [
 					"value": "scope_notes"
 				},
 				{
-					"name": "Search Api Query",
+					"name": "Search API Query",
 					"value": "search_api_query"
 				}
 			],
@@ -208,7 +208,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Api Key",
+			"displayName": "API Key",
 			"name": "security_apikey",
 			"type": "string",
 			"default": "",
@@ -247,7 +247,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"GET Search Json"
+						"GET Search JSON"
 					]
 				}
 			}
@@ -273,7 +273,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"GET Search Json"
+						"GET Search JSON"
 					]
 				}
 			}
@@ -298,7 +298,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"GET Search Json"
+						"GET Search JSON"
 					]
 				}
 			}
@@ -347,7 +347,7 @@ export const defaultDescription: INodeProperties[] = [
 					"value": "scope_notes"
 				},
 				{
-					"name": "Search Api Query",
+					"name": "Search API Query",
 					"value": "search_api_query"
 				}
 			],
@@ -365,13 +365,13 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"GET Search Json"
+						"GET Search JSON"
 					]
 				}
 			}
 		},
 		{
-			"displayName": "Api Key",
+			"displayName": "API Key",
 			"name": "security_apikey",
 			"type": "string",
 			"default": "",
@@ -391,7 +391,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"GET Search Json"
+						"GET Search JSON"
 					]
 				}
 			}

@@ -3,14 +3,14 @@ import { defaultDescription } from './resources/default';
 
 export class NytimesSemanticApi implements INodeType {
 	description: INodeTypeDescription = {
-		displayName: 'nytimes-semantic-api',
+		displayName: 'Nytimes Semantic API',
 		name: 'N8nDevNytimesSemanticApi',
 		icon: { light: 'file:./nytimes-semantic-api.png', dark: 'file:./nytimes-semantic-api.dark.png' },
 		group: ['input'],
 		version: 1,
 		subtitle: '={{\$parameter["operation"] + ": " + \$parameter["resource"]}}',
 		description: 'Semantic API complements the Articles API. With the Semantic API, you get access to the long list of people, places, organizations and other locations, entities and descriptors that make up the..',
-		defaults: { name: 'nytimes-semantic-api' },
+		defaults: { name: 'Nytimes Semantic API' },
 		usableAsTool: true,
 		inputs: [NodeConnectionTypes.Main],
 		outputs: [NodeConnectionTypes.Main],
